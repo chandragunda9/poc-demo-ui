@@ -1,0 +1,48 @@
+.login-container {
+    width: 50%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.5rem;
+    margin: 1rem;
+    border-radius: 10px;
+    margin: 0 auto;
+    margin-top: 5rem;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+    background-color: white;
+    animation: slideUp 1s ease-out;
+}
+
+.title {
+    font-size: 1.8rem;
+    color: black;
+    opacity: 0.8;
+}
+
+.login-actions {
+    display: flex;
+    justify-content: end;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+@media(max-width:900px) {
+    .login-container {
+        width: 90%;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
